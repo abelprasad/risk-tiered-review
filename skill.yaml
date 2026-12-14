@@ -1,0 +1,5 @@
+name: risk_tiered_review
+title: Risk-tiered review
+description: 'Review agent-written code by risk, not by line count: seven layers from pre-PR verification to fast rollback, fresh-context AI review, human approval scaled by blast radius, small PRs with written rollback, and an incident loop that upgrades the layer that missed. Use on every agent-written change or PR, when deciding how hard to read a diff before approving, or when setting up review gates for Claude Code or subagent work.'
+category: Work and knowledge
+include_in_prompt: true
