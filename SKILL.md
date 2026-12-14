@@ -58,11 +58,6 @@ When unsure which tier, go one tier up. Tier is set by blast radius, not diff si
 
 ## Boundaries
 
-- At work (Ascensus): generic templates and scaffolds only, filled in locally. No company code, checklists, reports, or repo names leave the work machine.
-- This skill governs how changes are reviewed, not what gets built. Pair it with the laziness ladder for scope decisions.
-
-## Available connectors
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+- This skill governs how changes are reviewed, not what gets built. Pair it with a scope discipline (smallest working change first) for build decisions.
+- At work, apply your employer's data rules first: review evidence and PR descriptions must not carry company code, checklists, reports, or repo names outside approved systems. When in doubt, keep the evidence generic and local.
+- Running this inside a multi-agent workspace? See [HERDR.md](HERDR.md) for the pane mapping: worker self-verifies, a fresh-context reviewer pane runs layer 2 cold, the lead surfaces PRs by tier, and the human approves.
